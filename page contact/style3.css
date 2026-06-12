@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+header {
+    background-color: #4eb07f;
+    padding: 20px 0;
+    text-align: center;
+    color: white;
+    border-bottom: 3px solid #12824d;
+}
+h1, h2 {
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #0f7c4d;
+}
+fieldset {
+    border: 2px solid #12824d;
+    border-radius: 10px;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 600px;
+    background-color: #e8f4ea;
+}
+
+legend {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #0f7c4d;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+input[type="number"],
+textarea {
+    width: 95%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #12824d;
+    border-radius: 5px;
+    box-sizing: border-box;
+    transition: all 0.3s ease; 
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+textarea:focus {
+    border-color: #1f7d4d;
+    box-shadow: 0 0 5px #1f7d4d;
+    outline: none;
+}
+
+button, input[type="reset"] {
+    background-color: #1f7d4d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px 5px 0 0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover, input[type="reset"]:hover {
+    background-color: #12824d;
+    transform: scale(1.05); 
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    color: #fff;
+    background-color: #1f7d4d;
+    border-top: 3px solid #12824d;
+}
+.obligatoire{
+    color: red;
+    font-weight: bold;
+
+}

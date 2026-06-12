@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta name="auteur" content="fatima ezzahra">
+    <meta name="description" content="formulaire de contact pour le site web officiel de L'ESSENCE DES PLANTES">
+    <meta name="keywords" content="ESSENCE DES PLANTES,formulaire,contact">
+    <meta charset="utf-8">
+    <link href="style3.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+<header align="center">
+    <center>
+        <h1 style="color: rgb(34, 110, 67);">Contactez-nous</h1>
+    </center>
+    <center>
+        <p style="color: rgb(30, 123, 49)">page de contact pour le site de L'ESSENCE DES PLANTES</p>
+        <hr>
+    </center>
+</header>
+<br><br>
+
+<form method="post" action="contact.html">
+
+<fieldset>
+    <legend><h1 style="color: rgb(17, 130, 92);">Informations Personnelles</h1></legend>
+    <table><tr></td>
+        <label for="nom" style="color:black;">nom: <span class="obligatoire">*</span></label><br>
+        
+        <input type="text" name="nom" id="nom" autocomplete="on" autofocus required><br><br>
+
+        <label for="prenom" style="color:black;">prenom: <span class="obligatoire">*</span></label><br>
+        <input type="text" name="prenom" id="prenom" autocomplete="on" required><br><br>
+
+        <label for="email" style="color:black;">Email:<span class="obligatoire">*</span> </label><br>
+        <input type="email" name="email" id="email" autocomplete="on" required><br><br>
+
+        <label for="telephone" style="color:black;">Telephone:</label><br>
+        <input type="tel" name="telephone" id="telephone" placeholder="0600000000" required><br><br>
+
+        <label for="motdepasse" style="color:black;">Mot de passe:</label><br>
+        <input type="password" name="motdepasse" id="motdepasse" required><br><br>
+    </td></tr></table>
+</fieldset>
+<br><br>
+
+<fieldset>
+    <legend><h2 style="color: rgb(19, 131, 82);">Informations supplémentaires</h2></legend>
+
+    <label>Genre:</label><br>
+    <input type="radio" name="genre" value="Femme">Femme<br>
+    <input type="radio" name="genre" value="Homme">Homme<br><br>
+
+    <label>VOTRE BUT DE LA VISITE DE NOTRE SITE WEB :</label><br>
+    <input type="checkbox" name="interets" value="loisir">loisir<br>
+    <input type="checkbox" name="interets" value="culture">culture<br>
+    <input type="checkbox" name="interets" value="education">Education<br><br>
+
+    <label>age:</label><br>
+    <input type="number" id="age" name="age" min="1" max="120" required><br><br>
+</fieldset>
+<br><br>
+
+<fieldset>
+    <legend>message</legend>
+    <label>votre message:<span class="obligatoire">*</span></label><br>
+    <textarea id="message" cols="50" rows="5" placeholder="Ecrivez votre message ici:" required></textarea>
+</fieldset>
+<br><br>
+
+<button type="button" onclick="envoyer()">Envoyer</button>
+<input type="reset" value="reinitialiser">
+
+</form>
+<br><br><br><br> 
+<script src="js javascript3.js"></script>
+</body>
+</html>

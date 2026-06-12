@@ -1,0 +1,106 @@
+.body{
+    
+background-color: #fafafa; 
+
+}
+
+
+header {
+  display: flex;
+  background-color: #f3f5f2; 
+  padding: 20px 40px;
+  
+  
+}
+
+.title{
+  font-family: "Cinzel Decorative", serif;
+  font-style: normal;
+  color: #8b5e3c;
+  letter-spacing: 2px;
+  font-weight: 900;
+  
+}
+#citation{
+    font-size: 40px;
+   font-family: 'verdena';
+    color:#ffffffe4;
+    margin-top: 20px;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+   padding: 30px;
+   text-align: center;
+}
+#image{  
+   background: linear-gradient(to bottom, rgba(255,255,255,0.7), rgba(255,255,255,0.7)), 
+              url("naturel.jpg");
+   
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+    background-image:url("naturel.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 30px ;
+    border-radius: 30px;
+    
+}
+img{
+   margin-top: 30px;
+  width: 150px;        
+  height: 150px;
+  border-radius: 50%;  
+  object-fit: cover;
+ 
+  
+} 
+.nameplante{
+  margin: 10px;
+  margin-left: 44px;
+  color: #8b5e3c;
+  cursor: pointer;        
+  transition: 0.3s;       
+  font-weight: 500;
+}
+.nameplante:hover {
+  color: #2e7d32;        
+  letter-spacing: 1px;   
+  transform: scale(1.05);
+  text-decoration: underline;
+}
+ .fenetre {
+  display: none;              
+  position: fixed;           
+  inset: 0;                   
+  background: rgba(0,0,0,0.6);
+  justify-content: center;    
+  align-items: center;        
+}
+
+.contenu-de-fenetre {
+  background: white;
+  width: 70%;        
+  max-width: 700px;
+  height: 80vh;      
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+   
+}
+
+.info-scroll {  
+   overflow-y: auto;         
+}
+
+#close {
+  align-self: flex-end;
+  cursor: pointer;
+  font-size: 22px;
+}
+.horizontal{display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap:8px;}
+#description-de-fenetre {
+  white-space: pre-line;
+  line-height: 1.6;
+}
+
+

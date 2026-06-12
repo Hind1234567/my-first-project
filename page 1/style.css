@@ -1,0 +1,66 @@
+header {
+  display: flex;
+  background-color: hsl(148, 91%, 83%); 
+  padding: 20px 40px;
+  animation-name: hind;
+  animation-duration: 5s;
+}
+.liens{
+    margin: 30px;
+    padding-left: 400px;
+    font-size: 19px;}
+a{
+  margin: 20px;
+}
+  @keyframes hind{
+    from{
+        background-color: #83fa83;
+        width: 0;
+    }
+    to{
+        background-color: rgb(173, 254, 195);
+        width: 100%;
+    }
+    
+  }
+  
+
+title{
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #8b5e3c;
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 2px;
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 900;
+  font-style: normal;
+}
+legend{
+    text-decoration-line: underline ;
+    text-decoration-color: rgb(95, 248, 110);
+    text-decoration-style:wavy ;
+}
+p{
+    text-align: center;
+}
+fieldset{
+    background-color: rgb(174, 254, 174);
+}
+.gallery{
+    display: grid;
+    grid-template-columns:repeat(auto-fill,minmax(200px, 1fr)) ;
+    gap: 20 px;
+    justify-items: center;
+}
+.gallery img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 10px;
+    
+
+}
